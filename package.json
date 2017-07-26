@@ -53,8 +53,8 @@
   "main": "n/a",
   "scripts": {
     "serve": "gatsby develop",
-    "build": "gatsby build",
-    "build-pl": "gatsby build --prefix-paths",
+    "build": "node init && gatsby build",
+    "build-pl": "node init && gatsby build --prefix-paths",
     "clean": "rm -rf public",
     "lint": "eslint --ext .js,.jsx --ignore-pattern public,static .",
     "gh-deploy": "npm run clean && npm run build-pl && gh-pages -d public"
